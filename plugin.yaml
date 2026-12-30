@@ -1,0 +1,7 @@
+id: calendar-bridge
+name: 日历桥
+version: 0.1.0
+description: 导入或订阅 .ics 课表、考试与日程，查询当天/近期安排并导出 .ics；只读导入、不写外部日历账号。
+apiVersion: "1.0.0"
+depends: [tools, web]
+repository: https://github.com/gfdcgjiy/whalelife-plugin-calendar-bridge
